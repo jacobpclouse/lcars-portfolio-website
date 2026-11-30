@@ -1239,14 +1239,16 @@ nav button	{
 	display: flex;
 	align-items: center;
 	justify-content: flex-end;
-	height: 4.25rem;
+	height: 10vw;
+	min-height: 125px;
 	background-color: var(--panel-5-color);
 }
 
 .panel-6	{
 	display: flex;
 	justify-content: flex-end;
-	height: 29vh;
+	height: 10vw;
+	min-height: 125px;
 	max-height: 360px;
 	background-color: var(--panel-6-color);
 }
@@ -1260,9 +1262,9 @@ nav button	{
 .panel-7	{
 	display: flex;
 	justify-content: flex-end;
-	height: 30vh;
+	height: 10vw;
+	min-height: 125px;
 	background-color: var(--panel-7-color);
-	border-top: var(--panel-border);
 }
 
 button[class^="panel-"] {

@@ -17,8 +17,9 @@
 	</main>
 	<script>
 		// Choose a theme: classic, lower-decks, lower-decks-padd, nemesis-blue, picard, or voyager.
-		// const ACTIVE_THEME = "nemesis-blue";
 		const ACTIVE_THEME = "voyager";
+		// const ACTIVE_THEME = "nemesis-blue";
+		// const ACTIVE_THEME = "voyager";
 
 		const THEMES = {
 			classic: "assets/classic.html",
@@ -139,7 +140,7 @@
 
 				<section class="portfolio-section portfolio-education" id="education" aria-labelledby="education-title">
 					<p class="portfolio-kicker">Education</p>
-					<h2 id="education-title">My Alma Mater</h2>
+					<h2 id="education-title">Alma Mater</h2>
 					<hr class="lcars-bar">
 					<div class="portfolio-card">
 						<div class="portfolio-card-heading"><div><h3>M.S. in Computer Science</h3><p class="portfolio-organization">University at Albany, SUNY</p></div><p class="portfolio-date">2023</p></div>
@@ -230,7 +231,7 @@
 				throw new Error(`The selected theme "${ACTIVE_THEME}" is missing its stylesheet or main content region.`);
 			}
 
-			document.title = "Jacob Clouse | Software Engineer";
+			document.title = "Jacob Clouse | Senior Software Engineer";
 			const themeStylesheet = document.createElement("link");
 			themeStylesheet.rel = "stylesheet";
 			themeStylesheet.href = new URL(stylesheet.getAttribute("href"), themeUrl).href;

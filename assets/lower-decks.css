@@ -1019,14 +1019,16 @@ nav button	{
 .panel-5	{
 	display: flex;
 	justify-content: flex-end;
-	height: 30vh;
+	height: 10vw;
+	min-height: 125px;
 	background-color: var(--panel-5-color);
 }
 
 .panel-6	{
 	display: flex;
 	justify-content: flex-end;
-	height: 18vh;
+	height: 10vw;
+	min-height: 125px;
 	background-color: var(--panel-6-color);
 }
 
@@ -1039,8 +1041,8 @@ nav button	{
 .panel-7 {
 	display: flex;
 	justify-content: flex-end;
-	height: 30vh;
-	border-top: var(--panel-border);
+	height: 10vw;
+	min-height: 125px;
 	background-color: var(--panel-7-color);
 }
 
